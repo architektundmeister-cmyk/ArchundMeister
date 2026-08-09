@@ -258,29 +258,19 @@ const HorizontalPhilosophy = () => {
             </div>
   
             {/* Architekt Card */}
-            <div className="w-[85vw] md:w-[60vw] h-[70vh] bg-white text-am-black p-8 md:p-16 flex flex-col justify-between relative group hover:scale-[1.02] transition-transform duration-500">
+            <div className="w-[85vw] md:w-[60vw] h-[70vh] flex flex-col justify-center relative group">
                 <div className="font-display text-[10rem] md:text-[15rem] leading-none absolute -top-10 -right-10 opacity-10 group-hover:opacity-20 transition-opacity">A</div>
-                <h3 className="font-display text-5xl md:text-7xl font-bold tracking-tighter">ARCHITEKT</h3>
-                <div className="grid md:grid-cols-2 gap-8">
-                    <div>
-                        <p className="font-mono text-sm uppercase tracking-widest mb-4 border-b border-black pb-2">Fokus</p>
-                        <p className="text-lg leading-relaxed">Proportion. Licht. Kontext. Der Entwurf folgt keinen Trends, sondern architektonischen Prinzipien.</p>
-                    </div>
-                    <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=80" className="w-full h-48 object-cover grayscale" alt="Architektur Skizze" />
-                </div>
+                <h3 className="font-display text-5xl md:text-7xl font-bold tracking-tighter mb-8">ARCHITEKT</h3>
+                <p className="font-mono text-sm uppercase tracking-widest mb-4 border-b border-white/20 pb-2 w-fit">Fokus</p>
+                <p className="font-mono text-lg md:text-xl leading-relaxed text-gray-400 max-w-md">Proportion. Licht. Kontext. Der Entwurf folgt keinen Trends, sondern architektonischen Prinzipien.</p>
             </div>
-  
+
             {/* Meister Card */}
-            <div className="w-[85vw] md:w-[60vw] h-[70vh] bg-[#222] text-white p-8 md:p-16 flex flex-col justify-between relative group hover:scale-[1.02] transition-transform duration-500 border border-white/10">
+            <div className="w-[85vw] md:w-[60vw] h-[70vh] flex flex-col justify-center relative group">
                 <div className="font-display text-[10rem] md:text-[15rem] leading-none absolute -top-10 -right-10 opacity-10 group-hover:opacity-20 transition-opacity">M</div>
-                <h3 className="font-display text-5xl md:text-7xl font-bold tracking-tighter">MEISTER</h3>
-                <div className="grid md:grid-cols-2 gap-8">
-                    <div>
-                        <p className="font-mono text-sm uppercase tracking-widest mb-4 border-b border-white pb-2">Handwerk</p>
-                        <p className="text-lg leading-relaxed text-gray-300">Materialwissen. Präzision. 30 Jahre Erfahrung. Keine Maschine ersetzt das Auge des Meisters.</p>
-                    </div>
-                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80" className="w-full h-48 object-cover grayscale opacity-70" alt="Meister Werkstatt" />
-                </div>
+                <h3 className="font-display text-5xl md:text-7xl font-bold tracking-tighter mb-8">MEISTER</h3>
+                <p className="font-mono text-sm uppercase tracking-widest mb-4 border-b border-white/20 pb-2 w-fit">Handwerk</p>
+                <p className="font-mono text-lg md:text-xl leading-relaxed text-gray-400 max-w-md">Materialwissen. Präzision. 30 Jahre Erfahrung. Keine Maschine ersetzt das Auge des Meisters.</p>
             </div>
 
              {/* CTA Card */}
