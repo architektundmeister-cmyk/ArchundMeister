@@ -258,16 +258,14 @@ const HorizontalPhilosophy = () => {
             </div>
   
             {/* Architekt Card */}
-            <div className="w-[85vw] md:w-[60vw] h-[70vh] flex flex-col justify-center relative group">
-                <div className="font-display text-[10rem] md:text-[15rem] leading-none absolute -top-10 -right-10 opacity-10 group-hover:opacity-20 transition-opacity">A</div>
+            <div className="w-[85vw] md:w-[60vw] h-[70vh] flex flex-col justify-center">
                 <h3 className="font-display text-5xl md:text-7xl font-bold tracking-tighter mb-8">ARCHITEKT</h3>
                 <p className="font-mono text-sm uppercase tracking-widest mb-4 border-b border-white/20 pb-2 w-fit">Fokus</p>
                 <p className="font-mono text-lg md:text-xl leading-relaxed text-gray-400 max-w-md">Proportion. Licht. Kontext. Der Entwurf folgt keinen Trends, sondern architektonischen Prinzipien.</p>
             </div>
 
             {/* Meister Card */}
-            <div className="w-[85vw] md:w-[60vw] h-[70vh] flex flex-col justify-center relative group">
-                <div className="font-display text-[10rem] md:text-[15rem] leading-none absolute -top-10 -right-10 opacity-10 group-hover:opacity-20 transition-opacity">M</div>
+            <div className="w-[85vw] md:w-[60vw] h-[70vh] flex flex-col justify-center">
                 <h3 className="font-display text-5xl md:text-7xl font-bold tracking-tighter mb-8">MEISTER</h3>
                 <p className="font-mono text-sm uppercase tracking-widest mb-4 border-b border-white/20 pb-2 w-fit">Handwerk</p>
                 <p className="font-mono text-lg md:text-xl leading-relaxed text-gray-400 max-w-md">Materialwissen. Präzision. 30 Jahre Erfahrung. Keine Maschine ersetzt das Auge des Meisters.</p>
